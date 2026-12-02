@@ -1,0 +1,6 @@
+{
+  "name": "Sea Turtle Night Guardian",
+  "description": "A bilingual Coastal Georgia night light checker that helps beach visitors and residents keep lights safe for nesting loggerhead sea turtles and hatchlings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
